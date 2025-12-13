@@ -1,14 +1,7 @@
-# PhaseOrderingPrediction - Done As part of Project Work 
+# PhaseOrderingPrediction -  Project Work 
 
 Predicting phase-separation morphologies in fluids near phase transitions using machine learning 
 
-Project repository:
-https://github.com/achays/PhaseOrderingPrediction
-
-Related project (solar cell simulator mentioned in the report):
-https://github.com/achays/SolarCellSimulatorApp
-
----
 
 ## Overview
 
@@ -164,36 +157,4 @@ To reproduce the decision-boundary plots:
 - Naive Bayes produced poor/uninformative boundaries for this task.
 - Overall, ML models can reproduce phase diagrams and provide a fast alternative to heavy microscopic simulation for exploratory studies.
 
----
 
-## How to contribute
-
-- Add new datasets (real or simulated) in `data/` and update loaders accordingly.
-- Add parameter sweep notebooks or scripts to automate hyperparameter grids and generate summary figures.
-- Improve data validation and standardize file naming / metadata (e.g., include JSON manifest mapping filenames to class labels).
-- Add unit tests for loaders and core training utilities.
-
-If you want to contribute, please open an issue or submit a pull request on this repository. Contact: GitHub user `achays`.
-
----
-
-## References
-
-- Standard ML libraries and documentation (scikit-learn, XGBoost)
-- Background material on phase separation and phase ordering in condensed matter physics
-
----
-
-## License
-
-If you would like this project to be open-source, consider adding a LICENSE file (MIT or similar). If no license file is present, the repository currently has no explicit license.
-
----
-
-If you want, I can:
-- generate a requirements.txt from the notebooks,
-- add example scripts for training and visualization,
-- create a CONTRIBUTING.md and LICENSE file,
-- or produce a short quickstart notebook that runs one model end-to-end (data → train → plot).
-
-Tell me which of the above you'd like next and I will add it to the repo or show content here.
